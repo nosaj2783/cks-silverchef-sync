@@ -1,6 +1,7 @@
 SKU,Status
 3pa-3841-btgab9-1710-0002-SC,archived
 3pa-5092-1249230-SC,archived
+742817-SC,archived
 745697-SC,archived
 750860-SC,archived
 751833-SC,archived
@@ -32,7 +33,6 @@ SKU,Status
 779362-SC,archived
 779587-SC,archived
 779647-SC,archived
-779688-SC,archived
 779904-SC,archived
 779905-SC,archived
 779940-SC,archived
@@ -58,6 +58,7 @@ SKU,Status
 796550-SC,archived
 796597-SC,archived
 797496-SC,archived
+798179-SC,archived
 799356-SC,archived
 799443-SC,archived
 799478-SC,archived
@@ -66,7 +67,6 @@ SKU,Status
 800186-SC,archived
 800505-SC,archived
 800508-SC,archived
-802980-SC,archived
 804335-SC,archived
 805056-SC,archived
 805479-SC,archived
@@ -75,7 +75,6 @@ SKU,Status
 806118-SC,archived
 806576-SC,archived
 806638-SC,archived
-808635-SC,archived
 808917-SC,archived
 809894-SC,archived
 810224-SC,archived
@@ -167,10 +166,8 @@ SKU,Status
 839198-SC,archived
 839370-SC,archived
 840796-SC,archived
-840939-SC,archived
 841182-SC,archived
 841235-SC,archived
-841387-SC,archived
 841737-SC,archived
 841833-SC,archived
 842053-SC,archived
@@ -281,7 +278,6 @@ SKU,Status
 868653-SC,archived
 868841-SC,archived
 868983-SC,archived
-869082-SC,archived
 869084-SC,archived
 869110-SC,archived
 869121-SC,archived
@@ -289,7 +285,6 @@ SKU,Status
 870046-SC,archived
 870158-SC,archived
 870256-SC,archived
-870599-SC,archived
 870734-SC,archived
 870974-SC,archived
 871138-SC,archived
@@ -304,7 +299,6 @@ SKU,Status
 874178-SC,archived
 874210-SC,archived
 874321-SC,archived
-874349-SC,archived
 874500-SC,archived
 874617-SC,archived
 874632-SC,archived
@@ -361,7 +355,6 @@ SKU,Status
 885293-SC,archived
 885335-SC,archived
 885408-SC,archived
-886049-SC,archived
 886682-SC,archived
 887001-SC,archived
 887174-SC,archived
@@ -389,10 +382,8 @@ SKU,Status
 893929-SC,archived
 894717-SC,archived
 895269-SC,archived
-895270-SC,archived
 895285-SC,archived
 895359-SC,archived
-895785-SC,archived
 896387-SC,archived
 896716-SC,archived
 897007-SC,archived
@@ -448,7 +439,6 @@ SKU,Status
 911981-SC,archived
 911987-SC,archived
 911990-SC,archived
-911991-SC,archived
 911992-SC,archived
 912964-SC,archived
 912965-SC,archived
