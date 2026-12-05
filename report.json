@@ -1,9 +1,9 @@
 {
- "run_utc": "2026-12-05T17:03:43.017917+00:00",
+ "run_utc": "2026-12-05T23:10:55.274480+00:00",
  "feed_items": 2392,
- "previous_items": 2326,
+ "previous_items": 2392,
  "update_rows": 2391,
- "archive_rows": 499,
+ "archive_rows": 489,
  "frozen_sold_out_on_cks": [
   "903042-SC"
  ],
