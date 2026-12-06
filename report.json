@@ -1,15 +1,15 @@
 {
- "run_utc": "2026-12-05T23:10:55.274480+00:00",
- "feed_items": 2392,
+ "run_utc": "2026-12-06T07:16:17.105043+00:00",
+ "feed_items": 2390,
  "previous_items": 2392,
- "update_rows": 2391,
- "archive_rows": 489,
+ "update_rows": 2389,
+ "archive_rows": 486,
  "frozen_sold_out_on_cks": [
   "903042-SC"
  ],
  "cks_storefront": "ok",
  "cks_sc_variants_seen": 1722,
- "new_since_last_alert": 117,
+ "new_since_last_alert": 0,
  "alert": "sent 200",
  "sold_on_sc_live_on_cks": [
   "755575-SC",
@@ -62,6 +62,7 @@
   "867481-SC",
   "868805-SC",
   "869689-SC",
+  "872106-SC",
   "875739-SC",
   "877437-SC",
   "882723-SC",
