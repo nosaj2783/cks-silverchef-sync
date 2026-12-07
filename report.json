@@ -1,13 +1,13 @@
 {
- "run_utc": "2026-12-07T07:50:59.941509+00:00",
+ "run_utc": "2026-12-07T21:44:24.112614+00:00",
  "feed_items": 2358,
- "previous_items": 2390,
+ "previous_items": 2358,
  "update_rows": 2358,
- "archive_rows": 525,
+ "archive_rows": 523,
  "frozen_sold_out_on_cks": [],
  "cks_storefront": "ok",
  "cks_sc_variants_seen": 1721,
- "new_since_last_alert": 10,
+ "new_since_last_alert": 0,
  "alert": "sent 200",
  "sold_on_sc_live_on_cks": [
   "755575-SC",
