@@ -83,6 +83,7 @@ SKU,Status
 809109-SC,archived
 810829-SC,archived
 810929-SC,archived
+811179-SC,archived
 811274-SC,archived
 811547-SC,archived
 811728-SC,archived
@@ -111,6 +112,7 @@ SKU,Status
 820802-SC,archived
 820860-SC,archived
 820891-SC,archived
+821107-SC,archived
 821463-SC,archived
 821833-SC,archived
 822299-SC,archived
@@ -157,7 +159,6 @@ SKU,Status
 833712-SC,archived
 833876-SC,archived
 833881-SC,archived
-834408-SC,archived
 834413-SC,archived
 834754-SC,archived
 835519-SC,archived
@@ -198,7 +199,6 @@ SKU,Status
 844073-SC,archived
 844134-SC,archived
 844573-SC,archived
-844836-SC,archived
 844854-SC,archived
 845051-SC,archived
 845130-SC,archived
@@ -226,7 +226,6 @@ SKU,Status
 851478-SC,archived
 851926-SC,archived
 852319-SC,archived
-852579-SC,archived
 852882-SC,archived
 853429-SC,archived
 853495-SC,archived
@@ -256,6 +255,7 @@ SKU,Status
 857037-SC,archived
 857038-SC,archived
 857077-SC,archived
+857079-SC,archived
 857246-SC,archived
 857640-SC,archived
 857667-SC,archived
@@ -364,9 +364,11 @@ SKU,Status
 884896-SC,archived
 885335-SC,archived
 885408-SC,archived
+885409-SC,archived
 885410-SC,archived
 885411-SC,archived
 885688-SC,archived
+886082-SC,archived
 886474-SC,archived
 886682-SC,archived
 886756-SC,archived
@@ -388,6 +390,7 @@ SKU,Status
 891455-SC,archived
 891470-SC,archived
 891471-SC,archived
+891476-SC,archived
 891477-SC,archived
 891479-SC,archived
 891665-SC,archived
@@ -406,9 +409,11 @@ SKU,Status
 894818-SC,archived
 895285-SC,archived
 895359-SC,archived
+895559-SC,archived
 895686-SC,archived
 895688-SC,archived
 895714-SC,archived
+895715-SC,archived
 896325-SC,archived
 896387-SC,archived
 897007-SC,archived
@@ -453,10 +458,10 @@ SKU,Status
 905771-SC,archived
 906440-SC,archived
 906582-SC,archived
-907287-SC,archived
 907394-SC,archived
 908364-SC,archived
 908381-SC,archived
+908599-SC,archived
 908824-SC,archived
 909303-SC,archived
 909623-SC,archived
@@ -507,7 +512,6 @@ SKU,Status
 925610-SC,archived
 930855-SC,archived
 931413-SC,archived
-932488-SC,archived
 933396-SC,archived
 933397-SC,archived
 934054-SC,archived
