@@ -1,14 +1,14 @@
 {
- "run_utc": "2026-12-17T16:27:14.328258+00:00",
- "feed_items": 2398,
+ "run_utc": "2026-12-17T21:07:12.945512+00:00",
+ "feed_items": 2396,
  "previous_items": 2398,
- "update_rows": 2398,
- "archive_rows": 512,
+ "update_rows": 2396,
+ "archive_rows": 514,
  "frozen_sold_out_on_cks": [],
  "cks_storefront": "ok",
  "cks_sc_variants_seen": 1569,
  "new_since_last_alert": 27,
- "alert": null,
+ "alert": "sent 200",
  "sold_on_sc_live_on_cks": [
   "748398-SC",
   "765393-SC",
@@ -16,6 +16,7 @@
   "788135-SC",
   "796542-SC",
   "796546-SC",
+  "798960-SC",
   "816994-SC",
   "818090-SC",
   "829283-SC",
@@ -26,6 +27,7 @@
   "839141-SC",
   "841201-SC",
   "844573-SC",
+  "845829-SC",
   "854631-SC",
   "856669-SC",
   "859210-SC",
@@ -62,6 +64,6 @@
  ],
  "baseline_run": false,
  "skipped_bad_rows": [],
- "on_sale": 600,
+ "on_sale": 598,
  "storefront": true
 }
