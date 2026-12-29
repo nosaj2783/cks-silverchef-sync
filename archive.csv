@@ -1,5 +1,4 @@
 SKU,Status
-742817-SC,archived
 748398-SC,archived
 755575-SC,archived
 763538-SC,archived
@@ -32,7 +31,6 @@ SKU,Status
 796546-SC,archived
 797251-SC,archived
 798110-SC,archived
-798179-SC,archived
 798420-SC,archived
 798960-SC,archived
 799224-SC,archived
@@ -65,6 +63,7 @@ SKU,Status
 812975-SC,archived
 813995-SC,archived
 815028-SC,archived
+815032-SC,archived
 815664-SC,archived
 816624-SC,archived
 816994-SC,archived
@@ -216,6 +215,7 @@ SKU,Status
 864509-SC,archived
 864659-SC,archived
 865005-SC,archived
+865164-SC,archived
 865165-SC,archived
 865167-SC,archived
 865542-SC,archived
@@ -251,6 +251,7 @@ SKU,Status
 874400-SC,archived
 874421-SC,archived
 874464-SC,archived
+875215-SC,archived
 875345-SC,archived
 875347-SC,archived
 875738-SC,archived
